@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://g2x661j8khfk" path="res://assets/pixel-art-christmas-gift-icon-png.webp" id="2_s0ogg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tsys3"]
-size = Vector2(64, 400)
+size = Vector2(64, 394)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_oxmgy"]
 size = Vector2(10, 200)
@@ -21,6 +21,7 @@ texture = ExtResource("2_s0ogg")
 flip_v = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TopPresent" unique_id=734979360]
+position = Vector2(0, -2)
 shape = SubResource("RectangleShape2D_tsys3")
 
 [node name="BottomPresent" type="StaticBody2D" parent="." unique_id=2061355727]
@@ -31,6 +32,7 @@ scale = Vector2(0.09, 0.4)
 texture = ExtResource("2_s0ogg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BottomPresent" unique_id=1789560543]
+position = Vector2(0, 1)
 shape = SubResource("RectangleShape2D_tsys3")
 
 [node name="ScoreZone" type="Area2D" parent="." unique_id=1008746873]

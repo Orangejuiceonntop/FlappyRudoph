@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cikrtrf8hx6f3" path="res://assets/sprite.png" id="2_g2els"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_tsys3"]
-radius = 49.010204
+radius = 47.0
 
 [node name="node2d" type="Node2D" unique_id=1007373153]
 
