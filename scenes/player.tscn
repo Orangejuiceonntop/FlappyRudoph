@@ -1,19 +1,21 @@
 [gd_scene format=3 uid="uid://i5r0lvgxjs03"]
 
 [ext_resource type="Script" uid="uid://bl500e6d1lw7h" path="res://scenes/player.gd" id="1_g2els"]
-[ext_resource type="Texture2D" uid="uid://bwbijm0dkx2r" path="res://icon.svg" id="2_qhqgy"]
+[ext_resource type="Texture2D" uid="uid://cikrtrf8hx6f3" path="res://assets/sprite.png" id="2_g2els"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_tsys3"]
-radius = 79.025314
+radius = 49.010204
 
-[node name="player" type="Node2D" unique_id=1007373153]
+[node name="node2d" type="Node2D" unique_id=1007373153]
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=1592861990]
 motion_mode = 1
 script = ExtResource("1_g2els")
 
 [node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=1847116355]
-texture = ExtResource("2_qhqgy")
+position = Vector2(-2, 4)
+scale = Vector2(0.13, 0.13)
+texture = ExtResource("2_g2els")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1470807319]
 position = Vector2(0, 1)

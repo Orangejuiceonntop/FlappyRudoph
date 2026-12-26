@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://c0d1vajuh7p1t"]
+
+[ext_resource type="Script" uid="uid://bvwe0x2cnppqe" path="res://scenes/presents.gd" id="1_s0ogg"]
+[ext_resource type="Texture2D" uid="uid://g2x661j8khfk" path="res://assets/pixel-art-christmas-gift-icon-png.webp" id="2_s0ogg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tsys3"]
+size = Vector2(64, 400)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oxmgy"]
+size = Vector2(10, 200)
+
+[node name="presents" type="Node2D" unique_id=1032904714]
+script = ExtResource("1_s0ogg")
+
+[node name="TopPresent" type="StaticBody2D" parent="." unique_id=1553026220]
+position = Vector2(0, -310)
+
+[node name="Sprite2D" type="Sprite2D" parent="TopPresent" unique_id=1575406283]
+scale = Vector2(0.09, 0.4)
+texture = ExtResource("2_s0ogg")
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TopPresent" unique_id=734979360]
+shape = SubResource("RectangleShape2D_tsys3")
+
+[node name="BottomPresent" type="StaticBody2D" parent="." unique_id=2061355727]
+position = Vector2(0, 310)
+
+[node name="Sprite2D" type="Sprite2D" parent="BottomPresent" unique_id=1503331013]
+scale = Vector2(0.09, 0.4)
+texture = ExtResource("2_s0ogg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BottomPresent" unique_id=1789560543]
+shape = SubResource("RectangleShape2D_tsys3")
+
+[node name="ScoreZone" type="Area2D" parent="." unique_id=1008746873]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreZone" unique_id=2065645037]
+shape = SubResource("RectangleShape2D_oxmgy")
+
+[connection signal="body_entered" from="ScoreZone" to="." method="_on_score_zone_body_entered"]
