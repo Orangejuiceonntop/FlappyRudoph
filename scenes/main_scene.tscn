@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://ca0qhy8e4f7tm" path="res://scenes/main_scene.gd" id="1_pu3yx"]
 [ext_resource type="PackedScene" uid="uid://i5r0lvgxjs03" path="res://scenes/player.tscn" id="1_w2twt"]
 [ext_resource type="Texture2D" uid="uid://dyc7j6x4ixcdb" path="res://assets/quiet-snowfall-night-stockcake.jpg" id="2_pu3yx"]
+[ext_resource type="AudioStream" uid="uid://coj0fhfclfoco" path="res://music/gr0za-winter-winter-music-630272.mp3" id="5_gubc5"]
+[ext_resource type="FontFile" uid="uid://b1k7mld4h2441" path="res://assets/EBGaramond-VariableFont_wght.ttf" id="5_rt2n2"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gubc5"]
 texture = ExtResource("1_7ykc4")
@@ -314,7 +316,9 @@ anchor_right = 1.0
 offset_top = 70.0
 offset_bottom = 137.0
 grow_horizontal = 2
-theme_override_font_sizes/font_size = 48
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("5_rt2n2")
+theme_override_font_sizes/font_size = 62
 text = "0"
 horizontal_alignment = 1
 
@@ -324,9 +328,14 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 32
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("5_rt2n2")
+theme_override_font_sizes/font_size = 50
 text = "Press space to jump!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=360641805]
+stream = ExtResource("5_gubc5")
+volume_db = -8.0
+autoplay = true
