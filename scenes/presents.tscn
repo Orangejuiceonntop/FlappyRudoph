@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bvwe0x2cnppqe" path="res://scenes/presents.gd" id="1_s0ogg"]
 [ext_resource type="Texture2D" uid="uid://g2x661j8khfk" path="res://assets/pixel-art-christmas-gift-icon-png.webp" id="2_s0ogg"]
+[ext_resource type="AudioStream" uid="uid://dba27gldh0u3n" path="res://music/freesound_community-ding-101492.mp3" id="3_upt4j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tsys3"]
 size = Vector2(64, 394)
@@ -39,5 +40,8 @@ shape = SubResource("RectangleShape2D_tsys3")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreZone" unique_id=2065645037]
 shape = SubResource("RectangleShape2D_oxmgy")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1346312018]
+stream = ExtResource("3_upt4j")
 
 [connection signal="body_entered" from="ScoreZone" to="." method="_on_score_zone_body_entered"]
