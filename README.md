@@ -4,7 +4,8 @@ A simply Flappy-Bird inspired game in which Rudolph has to weave in between pres
 
 Try it here: https://orangejuiceontop.itch.io/flappy-rudoph
 
-![Gameplay-image](https://cdn.hackclub.com/01a2b029-dc7e-7bcb-8294-e4d0adeedf33/Screenshot%202026-12-25%20at%208.17.14%E2%80%AFPM.png)
+<img width="1440" height="800" alt="Screenshot 2026-12-31 at 8 57 25 PM" src="https://github.com/user-attachments/assets/2111d7d2-6ecc-4014-8015-12b547f8d410" />
+
 
 ## How to play?
 - Use your spacebar to jump between the gift boxes
@@ -14,5 +15,5 @@ Try it here: https://orangejuiceontop.itch.io/flappy-rudoph
 ## Credits
 - This game was made in Godot!
 - Sound effects & music - Pixabay
-- Rudolph image - Pixilart
-- Bg image - StockCake
+- Rudolph image - Created by @FcknH03 on Pixilart
+- Background image & stack of presents - Created by me (Orangejuiceonntop) using Piskel
