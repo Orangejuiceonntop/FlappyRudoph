@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://g2x661j8khfk"
-path="res://.godot/imported/pixel-art-christmas-gift-icon-png.webp-1fe11624057d4a57497286af1013aea2.ctex"
+uid="uid://b4bbfdlunov63"
+path="res://.godot/imported/presents.png-c8cb979375188260138fcc36d3c6b345.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pixel-art-christmas-gift-icon-png.webp"
-dest_files=["res://.godot/imported/pixel-art-christmas-gift-icon-png.webp-1fe11624057d4a57497286af1013aea2.ctex"]
+source_file="res://assets/presents.png"
+dest_files=["res://.godot/imported/presents.png-c8cb979375188260138fcc36d3c6b345.ctex"]
 
 [params]
 

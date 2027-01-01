@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c0d1vajuh7p1t"]
 
 [ext_resource type="Script" uid="uid://bvwe0x2cnppqe" path="res://scenes/presents.gd" id="1_s0ogg"]
-[ext_resource type="Texture2D" uid="uid://g2x661j8khfk" path="res://assets/pixel-art-christmas-gift-icon-png.webp" id="2_s0ogg"]
+[ext_resource type="Texture2D" uid="uid://b4bbfdlunov63" path="res://assets/presents.png" id="2_br8yj"]
 [ext_resource type="AudioStream" uid="uid://dba27gldh0u3n" path="res://music/freesound_community-ding-101492.mp3" id="3_upt4j"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tsys3"]
@@ -17,8 +17,9 @@ script = ExtResource("1_s0ogg")
 position = Vector2(0, -310)
 
 [node name="Sprite2D" type="Sprite2D" parent="TopPresent" unique_id=1575406283]
-scale = Vector2(0.09, 0.4)
-texture = ExtResource("2_s0ogg")
+position = Vector2(0, 119)
+scale = Vector2(1, 1.595)
+texture = ExtResource("2_br8yj")
 flip_v = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TopPresent" unique_id=734979360]
@@ -28,9 +29,10 @@ shape = SubResource("RectangleShape2D_tsys3")
 [node name="BottomPresent" type="StaticBody2D" parent="." unique_id=2061355727]
 position = Vector2(0, 310)
 
-[node name="Sprite2D" type="Sprite2D" parent="BottomPresent" unique_id=1503331013]
-scale = Vector2(0.09, 0.4)
-texture = ExtResource("2_s0ogg")
+[node name="Sprite2D2" type="Sprite2D" parent="BottomPresent" unique_id=249881731]
+position = Vector2(-1, -119)
+scale = Vector2(1, 1.595)
+texture = ExtResource("2_br8yj")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BottomPresent" unique_id=1789560543]
 position = Vector2(0, 1)
